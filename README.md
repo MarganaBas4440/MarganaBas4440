@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi all, I'm MarganaBas4440 🪐
 
-<!--
-**MarganaBas4440/MarganaBas4440** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer who is into drones
 
-Here are some ideas to get you started:
+> Probably debugging something. | Indie hacker • TypeScript & React • native Finnish, learning Indonesian • basketball & electronics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I build with
+
+- `SQL`
+- `Swift & iOS`
+- `Zig`
+- `Lua`
+- `Go`
+- `JavaScript`
+
+### What I'm up to
+
+- 🔨 Building a weekend experiment
+- 🧪 Exploring CLI design
+
+### A few things about me
+
+- 💬 Ask me about testing
+- 🔭 Currently building a self-hosted dashboard
+- 🌱 Learning Finnish and Croatian
+
+_Feel free to reach out if something here resonates._
